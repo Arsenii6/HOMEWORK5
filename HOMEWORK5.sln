@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tumakov", "Tumakov\Tumakov.csproj", "{737A9BC0-9BE0-4AC6-A860-D00BAB44687E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "file", "file\file.csproj", "{681E4176-A6FD-43FF-A999-88C0FA1E771D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{737A9BC0-9BE0-4AC6-A860-D00BAB44687E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{737A9BC0-9BE0-4AC6-A860-D00BAB44687E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{737A9BC0-9BE0-4AC6-A860-D00BAB44687E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{737A9BC0-9BE0-4AC6-A860-D00BAB44687E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{681E4176-A6FD-43FF-A999-88C0FA1E771D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{681E4176-A6FD-43FF-A999-88C0FA1E771D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{681E4176-A6FD-43FF-A999-88C0FA1E771D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{681E4176-A6FD-43FF-A999-88C0FA1E771D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {11E6E626-EFD0-4165-8158-422FA54B862D}
+	EndGlobalSection
+EndGlobal
